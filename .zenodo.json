@@ -1,0 +1,31 @@
+{
+  "title": "FAIRness: Presentation Preparation, Collaboration and Sharing",
+  "upload_type": "presentation",
+  "description": "Training presentation on FAIR principles in scientific presentation preparation, collaboration, and sharing. The presentation introduces practical approaches and reproducible workflows for creating, collaborating on, and sharing FAIR scientific presentations.",
+  "creators": [
+    {
+      "name": "Sikder, Sujit Kumar",
+      "orcid": "0000-0002-0265-7394"
+    }
+  ],
+  "keywords": [
+    "FAIR principles",
+    "Scientific presentations",
+    "Open Science",
+    "Research Data Management",
+    "Reproducibility",
+    "Collaboration",
+    "Research Software"
+  ],
+  "license": "CC-BY-4.0",
+  "language": "eng",
+  "publication_date": "2026-11-23",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ssujit/dra_fairness_presentation",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
